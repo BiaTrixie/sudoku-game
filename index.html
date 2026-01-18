@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sudoku</h1>
+        
+        <div class="game-controls">
+            <button id="btnNovoJogo" class="btn btn-primary">Novo Jogo</button>
+            <button id="btnResolver" class="btn btn-secondary">Resolver</button>
+            <button id="btnLimpar" class="btn btn-danger">Limpar</button>
+        </div>
+
+        <div class="sudoku-container">
+            <div id="sudoku-grid" class="sudoku-grid"></div>
+        </div>
+
+        <div id="mensagem" class="mensagem"></div>
+    </div>
+
+    <script src="sudoku.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
